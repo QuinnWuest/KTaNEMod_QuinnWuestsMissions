@@ -12,15 +12,7 @@ MonoBehaviour:
   m_Name: 47ButMountainDew
   m_EditorClassIdentifier: 
   DisplayName: The 47 But Mountain Dew
-  Description: 'Rejected names include:
-
-    The 47 But 5''3"
-
-    The 47 But Body Odor
-
-    The 47 But Burrito Roller
-
-    The 47 But Budget Timwi'
+  Description: quibb
   GeneratorSetting:
     TimeLimit: 5025
     NumStrikes: 6
@@ -57,12 +49,6 @@ MonoBehaviour:
       ComponentTypes: 
       SpecialComponentType: 0
       ModTypes:
-      - BulbmapsModule
-    - Count: 1
-      AllowedSources: 0
-      ComponentTypes: 
-      SpecialComponentType: 0
-      ModTypes:
       - CastorModule
     - Count: 1
       AllowedSources: 0
@@ -93,19 +79,7 @@ MonoBehaviour:
       ComponentTypes: 
       SpecialComponentType: 0
       ModTypes:
-      - DominosaModule
-    - Count: 1
-      AllowedSources: 0
-      ComponentTypes: 
-      SpecialComponentType: 0
-      ModTypes:
       - EncryptionLingoModule
-    - Count: 1
-      AllowedSources: 0
-      ComponentTypes: 
-      SpecialComponentType: 0
-      ModTypes:
-      - Faulty14SegmentDisplayModule
     - Count: 1
       AllowedSources: 0
       ComponentTypes: 
@@ -130,6 +104,12 @@ MonoBehaviour:
       SpecialComponentType: 0
       ModTypes:
       - HaikuModule
+    - Count: 1
+      AllowedSources: 0
+      ComponentTypes: 
+      SpecialComponentType: 0
+      ModTypes:
+      - LangtonsBeeModule
     - Count: 1
       AllowedSources: 0
       ComponentTypes: 
@@ -171,7 +151,13 @@ MonoBehaviour:
       ComponentTypes: 
       SpecialComponentType: 0
       ModTypes:
-      - NotDoubleOhModule
+      - NotLightCycleModule
+    - Count: 1
+      AllowedSources: 0
+      ComponentTypes: 
+      SpecialComponentType: 0
+      ModTypes:
+      - NotOrientationCubeModule
     - Count: 1
       AllowedSources: 0
       ComponentTypes: 
@@ -274,6 +260,12 @@ MonoBehaviour:
       SpecialComponentType: 0
       ModTypes:
       - SwiftEyeTestModule
+    - Count: 1
+      AllowedSources: 0
+      ComponentTypes: 
+      SpecialComponentType: 0
+      ModTypes:
+      - TechnicoloredSquaresModule
     - Count: 1
       AllowedSources: 0
       ComponentTypes: 

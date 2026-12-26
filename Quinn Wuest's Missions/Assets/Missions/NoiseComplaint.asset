@@ -9,26 +9,32 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: -548183353, guid: 45b809be76fd7a3468b6f517bced6f28, type: 3}
-  m_Name: SWMTCBWebsite
+  m_Name: NoiseComplaint
   m_EditorClassIdentifier: 
-  DisplayName: Situations When Maintaining the Challenge Bombs Website
-  Description: 'spreadsheet go brrr
+  DisplayName: Noise Complaint
+  Description: 'wawawawawawawa
 
 
-    1x Forget Me Maybe'
+    [NeedyAugmentation]literallyNothing:cd=*0.2f;'
   GeneratorSetting:
     TimeLimit: 5400
     NumStrikes: 5
-    TimeBeforeNeedyActivation: 90
+    TimeBeforeNeedyActivation: 30
     FrontFaceOnly: 0
     OptionalWidgetCount: 5
     ComponentPools:
-    - Count: 36
+    - Count: 35
       AllowedSources: 0
       ComponentTypes: 
       SpecialComponentType: 0
       ModTypes:
       - literallyNothing
+    - Count: 1
+      AllowedSources: 0
+      ComponentTypes: 
+      SpecialComponentType: 0
+      ModTypes:
+      - needyAugmentation
     - Count: 1
       AllowedSources: 0
       ComponentTypes: 
@@ -76,12 +82,6 @@ MonoBehaviour:
       ComponentTypes: 
       SpecialComponentType: 0
       ModTypes:
-      - ForgetMeMaybeModule
-    - Count: 1
-      AllowedSources: 0
-      ComponentTypes: 
-      SpecialComponentType: 0
-      ModTypes:
       - GreenButtonModule
     - Count: 1
       AllowedSources: 0
@@ -113,6 +113,12 @@ MonoBehaviour:
       SpecialComponentType: 0
       ModTypes:
       - TheBlackPage
+    - Count: 1
+      AllowedSources: 0
+      ComponentTypes: 
+      SpecialComponentType: 0
+      ModTypes:
+      - bobParableUfo
     - Count: 1
       AllowedSources: 0
       ComponentTypes: 
@@ -220,13 +226,13 @@ MonoBehaviour:
       ComponentTypes: 
       SpecialComponentType: 0
       ModTypes:
-      - oldFogey
+      - offKeys
     - Count: 1
       AllowedSources: 0
       ComponentTypes: 
       SpecialComponentType: 0
       ModTypes:
-      - powModule
+      - oldFogey
     - Count: 1
       AllowedSources: 0
       ComponentTypes: 
